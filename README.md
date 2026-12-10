@@ -20,7 +20,7 @@
 
 - 🏢 Previously **Software Engineer @ Feezy.io** (EdTech, Sydney) 
   and **Intern @ IBM**
-- 🎓 Currently completing **Master of Computer Science** 
+- 🎓 Completed **Master of Computer Science** 
   (Software Engineering) at **University of Sydney**
 - 🏫 **Academic Tutor @ USyd** — teaching COMP2017 
   (Systems Programming)
