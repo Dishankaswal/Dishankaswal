@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About Me
 
-- 🏢 Previously **Software Engineer @ Feezy.io** (EdTech, Sydney) 
+- 🏢 Previously **Software Engineer @ HE Comply(Previously Feezy.io)** (EdTech, Sydney) 
   and **Intern @ IBM**
 - 🎓 Completed **Master of Computer Science** 
   (Software Engineering) at **University of Sydney**
