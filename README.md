@@ -13,11 +13,11 @@
     <img src="https://img.shields.io/badge/Portfolio-dishank--aswal--portfolio.vercel.app-blue?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </div>
-
+ 
 ---
-
+ 
 ## 👨‍💻 About Me
-
+ 
 - 🏢 Previously **Software Engineer @ HE Comply(Previously Feezy.io)** (EdTech, Sydney) 
   and **Intern @ IBM**
 - 🎓 Completed **Master of Computer Science** 
@@ -31,54 +31,47 @@
 - 📫 Reach me at **dishankaswalau@gmail.com**
 - 🌐 **Portfolio:** [dishank-aswal-portfolio.vercel.app](https://dishank-aswal-portfolio.vercel.app/)
 - 🌍 Open to **Full-Stack / SWE roles** in Australia either hybrid or remote considered
-
+ 
 ---
-
 ## 🚀 Featured Projects
-
-### 🏟️ [CodeArena](https://github.com/Dishankaswal/CodeArena) — Live: [codearenacontest.netlify.app](https://codearenacontest.netlify.app)
-
-> Full-stack competitive programming platform inspired by 
-> LeetCode & Codeforces
-
-- 🧑‍💻 Contest creation, management, and real-time participation
-- ⚙️ Multi-language code execution engine (C++, Java, Python, 
-  JS, Go, Rust) via Piston API
-- 🤖 AI-powered problem generator using Google Gemini API
-- 🗃️ Real-time database with Supabase (PostgreSQL + Auth)
-- **Stack:** React · Vite · Supabase · PostgreSQL · Gemini API 
-  · Piston API · Tailwind CSS
-
----
-
+ 
 ### 💬 [DocChat](https://github.com/Dishankaswal/DocChat) — Live: [my-docchat.netlify.app](https://my-docchat.netlify.app)
-
-> AI-powered RAG application — upload PDFs and chat with your 
-> documents using semantic vector search and Google Gemini AI
-
-- 📄 Upload `.pdf` or `.txt` files → text extracted and 
-  split into chunks
-- 🧠 Embedding Generation — Gemini API converts chunks 
-  into vectors
-- 🔍 Cosine similarity search retrieves the most relevant context
-- 🤖 RAG-Powered Chat — Gemini generates responses using 
-  retrieved document context, not just generic AI answers
-- 🔐 Secure user authentication via Supabase Auth
-- 💬 Chat history — view, manage, and revisit previous 
-  conversations
-- 📱 Fully responsive UI — optimised for desktop and mobile
-- **Stack:** React · Vite · Supabase · PostgreSQL · Gemini API 
-  · Tailwind CSS · Netlify
-
+ 
+> AI document assistant — upload PDFs, images or text files and get
+> answers with inline citations to the exact sections they came from
+ 
+- 🔎 **Semantic search:** Gemini embeddings (768 dimensions) stored in Supabase pgvector and searched with an HNSW cosine index and a similarity threshold
+- 📌 **Cited answers:** the model only sees numbered source sections and must cite them; invented citation numbers are stripped and every source expands to the exact text it came from
+- 🔐 **Secure backend:** Netlify Functions verify the Supabase token, keep the Gemini key server-side and rely on Row Level Security for every document and chat
+- 🛡️ **Safe handling:** server-built prompts treat document text as untrusted data, file types are checked by content, and a per-user daily quota is enforced in Postgres
+- 🪂 **Graceful fallback:** if embeddings or migrations are unavailable, local ranking keeps answers cited and chat working
+- 🧪 **Tested:** Vitest tests, GitHub Actions CI and an offline retrieval evaluation (27 answerable and 10 unanswerable questions)
+- 🎬 **Guided demo:** try a sample document without signing in
+- **Stack:** React · Vite · Supabase (Auth, PostgreSQL, pgvector) · Gemini API · Netlify Functions · Vitest · GitHub Actions
+ 
 ---
-
+ 
+### 🏟️ [CodeArena](https://github.com/Dishankaswal/CodeArena) — Live: [codearenacontest.netlify.app](https://codearenacontest.netlify.app)
+ 
+> Full-stack competitive programming platform inspired by
+> LeetCode & Codeforces
+ 
+- 🏁 **Contest management:** create, edit and delete contests with multiple problems, and browse upcoming, running and past contests
+- ⚙️ **Online code runner:** run C++, Java, Python, JavaScript, Go and Rust code from the browser through the Piston API
+- 🤖 **AI problem formatter:** paste a raw problem statement and Gemini returns a formatted HTML version
+- 🗃️ **Supabase backend:** PostgreSQL and Auth for contests, problems and registrations
+- 🔒 **Database access rules:** question rows are limited to contest creators and registered contestants once a contest starts, checked by automated tests against a disposable Postgres database
+- 🚧 **Next:** hidden test cases and server-side judging
+- **Stack:** React · Vite · Supabase · Gemini API · Piston API · Tailwind CSS
+ 
+---
 ## 🏆 Competitive Programming
-
+ 
 | Platform | Rating | Level | Problems Solved |
 |---|---|---|---|
 | LeetCode | 2,160 | Guardian (Top 1.12%) | 695+ |
 | Codeforces | 1625 | Expert | 838+ |
-
+ 
 <p align="center">
   <a href="https://leetcode.com/u/DishAnK_22/">
     <img src="https://img.shields.io/badge/LeetCode-Guardian%20%7C%20Rating%202%2C160%20%7C%20Top%201.12%25-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
@@ -87,11 +80,11 @@
     <img src="https://img.shields.io/badge/Codeforces-Expert%20%7C%20Peak%201725-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
   </a>
 </p>
-
+ 
 ---
-
+ 
 ## 🔧 Tech Stack
-
+ 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/>
@@ -108,11 +101,11 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40" height="40"/>
 </p>
-
+ 
 ---
-
+ 
 ## 🤝 Connect
-
+ 
 <p align="left">
   <a href="https://dishank-aswal-portfolio.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=flat&logo=vercel" height="30"/>
