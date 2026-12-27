@@ -47,7 +47,7 @@
 - 🪂 **Graceful fallback:** if embeddings or migrations are unavailable, local ranking keeps answers cited and chat working
 - 🧪 **Tested:** Vitest tests, GitHub Actions CI and an offline retrieval evaluation (27 answerable and 10 unanswerable questions)
 - 🎬 **Guided demo:** try a sample document without signing in
-- **Stack:** React · Vite · Supabase (Auth, PostgreSQL, pgvector) · Gemini API · Netlify Functions · Vitest · GitHub Actions
+- **Stack:** TypeScript · React · Vite · Supabase (Auth, PostgreSQL, pgvector) · Gemini API · Netlify Functions · Vitest · GitHub Actions
  
 ---
  
